@@ -8,7 +8,7 @@ the 3 additional columns to the right can be used to switch between the 2 scales
 
 the rightmost column is reserved for a future i2c parameter.
 
-again, no rules here - just press some buttons and see/hear what happens. the 2 buttons in the left bottom corner can help with trying things - the left one generates a new random matrix, and the right one clears it.
+again, no rules here - just press some buttons and see/hear what happens. the 2 buttons in the left bottom corner can help with trying things - the right one generates a new random matrix, and the left one clears it.
 
 the 2 buttons located under the mod matrix menu buttons can enable/disable the corresponding matrix. this can be an effective performance tool. and you can even perform on the matrix itself - the button in the middle of the leftmost column enables the momentary mode where matrix buttons will be toggled only while you press.
 

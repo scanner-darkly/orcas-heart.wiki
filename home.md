@@ -1,17 +1,15 @@
 **orca's heart** is an algorithmic polyrhythmic sequence generator.
 
-what is it? [[about this version]]
+there are other orcas. see what's different [[about this version]]
 
-start by [[flashing firmware]]  
-using it with er-301 / telexo / just friends? you'll need [[i2c setup]]
+before you can do anything you will need to [[flash firmware]]  
+using it with er-301 / telexo / just friends? learn more about [[i2c setup]]
 
 start by [[creating a sequence]]  
-expand it with [[transposition sequencer]]
-
+expand it with [[transposition sequencer]]  
 edit [[scales]]  
+_magic of orca's heart_ is in [[mod matrixes]]  
 save and load [[presets]]
-
-_magic of orca's heart is in_ [[mod matrixes]]
 
 every track on this EP was made with orca's heart:  
 https://scannerdarkly.bandcamp.com/album/orcas-heart

@@ -1,3 +1,5 @@
+## about this version
+
 this is the multipass based version - it can run on any of the monome eurorack modules except crow: white whale / earthsea / meadowphysics / ansible / teletype, and it can sequence er-301 / telexo / just friends by using [i2c](https://llllllll.co/t/a-users-guide-to-i2c/19219).
 
 there is also a [vcvrack version](https://llllllll.co/t/orca-s-heart/26343) of orca's heart, which uses the same engine and gives access to the same set of parameters. when you use the same values you should get same sequence in both, however this version has 2 built in mod matrixes which would be difficult to reproduce in vcvrack - i'm planning to add them as an expander vcvrack module at some point. this version also takes advantage of using the grid interface which makes it much more playable than the vcvrack module.

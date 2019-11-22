@@ -15,7 +15,7 @@ using it with er-301 / telexo / just friends? learn more about [[i2c setup]]
 start by [[creating a sequence]]  
 learn how different [[parameters]] affect sequences  
 create even longer sequences with [[transposition sequencer]]  
-edit [[scales]]  
+edit [[scales]] and [mute/unmute voices]  
 _magic of orca's heart_ is in [[mod matrixes]]  
 save your work by using [[presets]]
 

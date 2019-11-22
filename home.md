@@ -23,3 +23,6 @@ save your work by using [[presets]]
 
 every track on this EP was made with orca's heart:  
 https://scannerdarkly.bandcamp.com/album/orcas-heart
+
+you can find short video demos here:  
+https://instagram.com/scanner_darkly_

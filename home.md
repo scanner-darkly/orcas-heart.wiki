@@ -19,7 +19,8 @@ edit [[scales]] and [[mute/unmute voices]]
 _magic of orca's heart_ is in [[mod matrixes]]  
 save your work by using [[presets]]
 
-ready to explore more? check [[tips-&-tricks]]
+ready to explore more? check [[tips & tricks]]  
+any issues? see [[troubleshooting]]
 
 ---
 

@@ -18,6 +18,7 @@ to get started:
 [[transposition sequencer]]  
 [[scales]]  
 [[volume and other i2c parameters]]  
+[[delays]]  
 [[mod matrixes]] _this is where the magic of orca's heart lives_  
 [[presets]]  
 

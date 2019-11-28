@@ -1,26 +1,28 @@
 **orca's heart** is an algorithmic polyrhythmic sequence generator.
 
----
-
-there are other orcas. see what's different [[about this version]]
-
----
-
-before you can do anything you will need to [[flash firmware]]  
-connect [[inputs and outputs]]  
-using it with er-301 / telexo / just friends? learn more about [[i2c setup]]
+confused about various orcas?  
+find out more [[about this version]]
 
 ---
 
-start by [[creating a sequence]]  
-learn how different [[parameters]] affect sequences  
-create even longer sequences with [[transposition sequencer]]  
-edit [[scales]] and [[mute/unmute voices]]  
-_magic of orca's heart_ is in [[mod matrixes]]  
-save your work by using [[presets]]
+to get started:  
 
-ready to explore more? check [[tips & tricks]]  
-any issues? see [[troubleshooting]]
+[[flash firmware]]  
+[[inputs and outputs]]  
+[[i2c setup]]
+
+---
+
+[[creating a sequence]]  
+[[parameters]]  
+[[transposition sequencer]]  
+[[scales]]  
+[[mute/unmute voices]]  
+[[mod matrixes]] _this is where the magic of orca's heart lives_  
+[[presets]]  
+
+[[tips & tricks]]  
+[[troubleshooting]]
 
 ---
 

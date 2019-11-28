@@ -38,3 +38,10 @@ the main key for making more complex sequences is modulating various parameters 
 
 switch between scales manually - or use [[mod matrixes]] to control that (5th column from the right). you can also transpose either scale up by an octave (see [[scales]]) or use [[mod matrixes]] for that (3rd and 4th columns from the right).
 
+**volume and other i2c parameters**
+
+a great way to make a sequence more interesting is by controlling [[volume and other i2c parameters]]. volume is currently the only supported parameter and is available for all i2c devices (for er-301 you will need to set up `SC.CV` units to control VCAs or something similar). you can set them per individual voice and toggle or morph between 2 snapshots or randomize values on each step.
+
+**delays**
+
+to change the rhythmic groove or to spread voices that overlap too much use [[delays]]. this allows you to delay any voice from 1/8 to 8x of the clock interval. 

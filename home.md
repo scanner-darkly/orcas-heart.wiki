@@ -17,7 +17,7 @@ to get started:
 [[parameters]]  
 [[transposition sequencer]]  
 [[scales]]  
-[[mute/unmute voices]]  
+[[volume and other i2c parameters]]  
 [[mod matrixes]] _this is where the magic of orca's heart lives_  
 [[presets]]  
 

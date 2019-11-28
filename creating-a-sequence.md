@@ -4,7 +4,7 @@ orca's heart is not a conventional sequencer - you can't program your own sequen
 
 use the module knob to control the speed, or if your module has a trigger input you can also clock it from an external source. on ansible use buttons to decrease/increase the speed.
 
-unless you are on the presets page, the top row is the main menu and is present on every screen. the 2 buttons on the left open mod matrixes 1 and 2 - more on this below. the rightmost button is for i2c setup.
+unless you are on the presets or i2c pages, the top row is the main menu and is present on every screen. the 2 buttons on the left open mod matrixes 1 and 2 - more on this below. the rightmost button is for i2c setup.
 
 the rest of the buttons select one of the parameters to edit, from left to right:
 

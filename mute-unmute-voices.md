@@ -1,1 +1,0 @@
-you can mute and unmute individual voices by opening the i2c config page (the top right corner button) - the bottom row shows 8 highlighted buttons - press to toggle a voice.

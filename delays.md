@@ -1,4 +1,4 @@
-![delays diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/dealys.jpg)
+![delays diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/delays.jpg)
 
 by default all notes are output on the clock grid. this can create a rigid feel to the sequence. delays provide a way to make it sound more natural by giving the ability to delay each voice individually by steps as small as 1/8 of the clock interval. this is done on the delay page, selected by the 2nd button from the right in the top row.
 

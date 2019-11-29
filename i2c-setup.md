@@ -6,6 +6,6 @@ once you have i2c connected, enable it for your specific device. open the i2c pa
 
 no i2c | er-301 | just friends | telexo
 
-as soon as you select an i2c device it will send the sequence to it. 4 voices are available for telexo (8 if you have 2 connected and configured to work with different i2c addresses), 6 voices are available for just friends and 8 voices are available for er-301 (which will be output on `SC.CV`/`SC.TR` 1..8, and velocity will be output on `SC.CV` 16..24).
+as soon as you select an i2c device it will send the sequence to it. 4 voices are available for telexo (8 if you have 2 connected and configured to work with different i2c addresses), 6 voices are available for just friends and 8 voices are available for er-301 (which will be output on `SC.CV`/`SC.TR` 1..8, and velocity will be output on `SC.CV` 17..24).
 
 **important**: orca's heart acts as an i2c leader. you shouldn't have other i2c leaders on the same i2c bus (such as teletype or faderbank in leader mode) - multi leader setups are not supported. you won't damage anything, but you will likely experience missing notes or modules locking up.

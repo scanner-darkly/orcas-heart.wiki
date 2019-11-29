@@ -2,7 +2,7 @@
 
 a great way to make a sequence more interesting is by controlling various available i2c parameters. right now only volume is supported, but in the future you will be able to control TXo attack, delay and waveform and possibly more. 
 
-volume is supported for all i2c devices. you don't need to do any additional set up for just friends or telexo, for er-301 you will need to insert a VCA unit and a `SC.CV` unit (ports 16-24 for voices 1-8) and assign it to control the VCA level.
+volume is supported for all i2c devices. you don't need to do any additional set up for just friends or telexo, for er-301 you will need to insert a VCA unit and a `SC.CV` unit (ports 17-24 for voices 1-8) and assign it to control the VCA level.
 
 you should see 8 columns (6 for just friends) for each voice. to set the volume simply press anywhere. the bottom row is reserved for mutes. you can still change volume while a voice is muted. there are 2 snapshots available, selected with the buttons to the left. you can use them as 2 presets and just switch between them manually - this is the default `OFF` mode which you can select with the button in the bottom left corner. 
 

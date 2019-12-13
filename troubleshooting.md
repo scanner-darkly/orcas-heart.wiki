@@ -20,6 +20,10 @@ check your patch - normally you want to connect CV outputs to 1V/Oct oscillator 
 
 there is a start/stop button on [[delays]] page. switch to the page by pressing on the 2nd button from the right in the top corner and make sure the button is brightly lit (toggle a couple of times to confirm).
 
+**are you clocking it externally?**
+
+if you clock it externally, check if your external clock is running.
+
 **is your scale empty?**
 
 switch to any [[parameters]] page and check the bottom 2 rows - they display the scales. the leftmost buttons choose which scale is selected. if the currently selected scale is empty, no notes will be produced. simply select some scale notes.

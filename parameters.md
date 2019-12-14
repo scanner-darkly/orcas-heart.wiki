@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/parameter.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/parameter04.jpg)
 
 orca's heart is an algorithmic sequence generator, not a typical sequencer, so instead of defining a sequence you control various algorithm parameters. while you can't directly define a sequence you can try and steer it a certain way. here is how different parameters and features affect a sequence:
 
@@ -24,7 +24,7 @@ increasing this parameter will introduce more gaps into the sequence - this is a
 
 **gate length**
 
-this should change the gate length for all of the voices simultaneously. this might not work properly right now - will fix in a future version.
+this should change the gate length for all of the voices simultaneously. 
 
 **transpose**
 
@@ -36,7 +36,7 @@ the main key for making more complex sequences is modulating various parameters 
 
 **scales**
 
-switch between scales manually - or use [[mod matrixes]] to control that (5th column from the right). you can also transpose either scale up by an octave (see [[scales]]) or use [[mod matrixes]] for that (3rd and 4th columns from the right).
+switch between scales manually - or use [[mod matrixes]] to control that (5th column from the right). you can also transpose scales up or down by an octave (see [[scales]]) or use [[mod matrixes]] for that (4th column from the right).
 
 **volume and other i2c parameters**
 
@@ -44,4 +44,4 @@ a great way to make a sequence more interesting is by controlling [[volume and o
 
 **delays**
 
-to change the rhythmic groove or to spread voices that overlap too much use [[delays]]. this allows you to delay any voice from 1/8 to 8x of the clock interval. 
+to change the rhythmic groove or to spread voices that overlap too much use [[delays]]. this allows you to delay any voice from 1/8 to 8x of the clock interval. you can also apply swing.

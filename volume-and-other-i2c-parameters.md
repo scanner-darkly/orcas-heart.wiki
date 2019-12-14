@@ -14,4 +14,4 @@ above the `OFF` mode button 3 more modes are available for automating volume cha
 
 - `FLIP` mode toggles between the 2 snapshots each time a sequence starts.
 
-please note that the currently selected values are not shown, at least for now.
+please note that it always displays the values for the currently selected snapshot, not the values generated from morph / random etc. this might change in the future.

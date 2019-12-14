@@ -6,6 +6,8 @@ if you send some modulation to a parameter you should see the effect it has by s
 
 the 2 additional columns to the right can be used to switch between the 4 scales and to toggle octave transposition (which you select on the transpose page). please note that when switching between scales it will not switch if the scale is empty - this is to prevent it from being "trapped".
 
+there are 4 snapshots available for each matrix.  
+
 as with other parameters, no rules here - just press some buttons and see/hear what happens. the 2 buttons in the left bottom corner can help with trying things - the right one generates a new random matrix, and the left one clears it.
 
 the 2 buttons located under the mod matrix menu buttons can enable/disable the corresponding matrix. this can be an effective performance tool. and you can even perform on the matrix itself - the leftmost button in the 2nd row from the bottom enables the momentary mode where matrix buttons will be toggled only while you press.

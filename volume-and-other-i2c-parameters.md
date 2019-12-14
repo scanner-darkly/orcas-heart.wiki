@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/i2c.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/i2c04.jpg)
 
 a great way to make a sequence more interesting is by controlling various available i2c parameters. right now only volume is supported, but in the future you will be able to control TXo attack, delay and waveform and possibly more. 
 
@@ -13,3 +13,5 @@ above the `OFF` mode button 3 more modes are available for automating volume cha
 - `MORPH` mode will morph back and forth between snapshots, which each morph spread over the length of the sequence (so it will be affected by the length parameter).
 
 - `FLIP` mode toggles between the 2 snapshots each time a sequence starts.
+
+please note that the currently selected values are not shown, at least for now.

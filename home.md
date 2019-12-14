@@ -27,6 +27,9 @@ to get started:
 
 ---
 
+thread for questions / discussions:  
+https://llllllll.co/t/orcas-heart-multipass/27101
+
 every track on this EP was made with orca's heart:  
 https://scannerdarkly.bandcamp.com/album/orcas-heart
 

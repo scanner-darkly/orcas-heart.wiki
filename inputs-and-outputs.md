@@ -6,8 +6,8 @@ in the future there will be an option to switch outputs between notes and modula
 
 ### clock input
 
-modules that have a dedicated clock input can be clocked externally. on ansible trigger input 1 is the clock input. teletype currently cannot be clocked externally - this will be added in a future version.
-
+modules that have a dedicated clock input can be clocked externally. on ansible and teletype trigger input 1 is the clock input. on ansible trigger input 2 is reset. since teletype is not capable of detecting whether something was connected to a trigger input, you will need to stop the internal clock manually - that's 3rd button from the top in the rightmost column on the [[delays]] page.
+  
 ### clock output
 
 modules that have a clock output will send clock out 10ms trigger. for modules that don't have a dedicated clock output there will be an option added to use one of the gate outputs for that.

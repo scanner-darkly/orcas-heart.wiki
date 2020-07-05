@@ -20,7 +20,7 @@ trigger input 2 can be used to reset the sequence
 
 **teletype:**
 
-trigger input 1 is reserved for clock in (future version)  
+trigger input 1 is clock in
 trigger input 2 is reset  
 trigger input 3 toggles between scales  
 trigger input 4 toggles scale A transposition by an octave up  

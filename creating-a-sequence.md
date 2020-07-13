@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/parameter04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/parameter04.jpg)
 
 orca's heart is not a conventional sequencer - you can't program your own sequences. instead, you select scale notes and change algorithm parameters, and it will generate a sequence for you.
 

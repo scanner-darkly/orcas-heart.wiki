@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/transpose04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/transpose04.jpg)
 
 the transpose page also has a simple sequencer. it only allows 8 steps but it can be surprisingly efficient for building complex sequences. to start/stop it press the rightmost button in the 2nd row. it advances each time the sequence resets, so this will be affected by the length parameter.
 

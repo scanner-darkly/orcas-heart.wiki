@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/i2c04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/i2c04.jpg)
 
 in order to use orca's heart with one of the supported i2c modules (er-301 / telexo / just friends) you will need to establish i2c connection. refer to [the i2c guide](https://llllllll.co/t/a-users-guide-to-i2c/19219) for details.
 

@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/i2c04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/i2c04.jpg)
 
 a great way to make a sequence more interesting is by controlling various available i2c parameters. right now only volume is supported, but in the future you will be able to control TXo attack, delay and waveform and possibly more. 
 

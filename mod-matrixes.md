@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/matrix04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/matrix04.jpg)
 
 now, this is where the fun is! orca's heart has 2 mod matrixes built in for self modulation. with just a few button presses you can create some really interesting and complex sequences. to open a mod matrix press one of the 2 leftmost menu buttons. you will see a slightly highlighted area under the parameter menu buttons. each row represents a modulation source, and each column represents the parameter being modulated. create a connection by simply pressing a button - this is like a typical pin matrix, only you use buttons instead of pins.
 

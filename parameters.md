@@ -1,4 +1,4 @@
-![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/master/docs/parameter04.jpg)
+![diagram](https://raw.githubusercontent.com/scanner-darkly/orcas-heart/main/docs/parameter04.jpg)
 
 orca's heart is an algorithmic sequence generator, not a typical sequencer, so instead of defining a sequence you control various algorithm parameters. while you can't directly define a sequence you can try and steer it a certain way. here is how different parameters and features affect a sequence:
 

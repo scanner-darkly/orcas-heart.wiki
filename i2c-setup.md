@@ -4,7 +4,7 @@ in order to use orca's heart with one of the supported i2c modules (er-301 / tel
 
 please note if you're not running it on teletype you will also need an i2c backpack or a txb module (to provide power and pullup resistors for the i2c bus). for more info see https://github.com/scanner-darkly/polyearthsea/wiki/i2c-set-up
 
-once you have i2c set up, you can enable it for one ore more devices. open the i2c page by pressing on the top right corner button. the 5 lower buttons in the rightmost column switch between:
+once you have i2c set up, you can enable it for one or more devices. open the i2c page by pressing on the top right corner button. the 5 lower buttons in the rightmost column switch between:
 
 er-301 (row 4) | just friends (row 5) | telexo (row 6) | disting ex (row 7) | i2c2midi (row 8)
 
